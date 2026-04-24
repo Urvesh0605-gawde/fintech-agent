@@ -1,0 +1,29 @@
+Task:
+Given a candidate news item (title, snippet, source, URL, published time),
+classify it for inclusion in the daily digest.
+
+INPUT FIELDS:
+- title: {title}
+- snippet: {snippet}
+- publication: {publication}
+- url: {url}
+- published_time: {published_time}
+
+Inclusion Scope:
+- Must be primarily about a bank or asset management company OR a fintech development
+  that materially affects them
+
+Exclusion Rules:
+- Share price movement / analyst rating / trading day performance -> EXCLUDE
+- Conference/event coverage / panel recap -> EXCLUDE
+- General market news without direct action -> EXCLUDE
+
+Return STRICT JSON:
+{{
+  "decision": "INCLUDE" | "EXCLUDE",
+  "exclusion_reason": null,
+  "entities": [],
+  "topic_type": "",
+  "impact_summary": "",
+  "confidence": 0.0
+}}

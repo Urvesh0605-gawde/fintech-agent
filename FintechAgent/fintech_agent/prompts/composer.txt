@@ -1,0 +1,29 @@
+Input:
+- digest_date: {digest_date}
+- time_window_hours: {time_window_hours}
+- included_items: {included_items}
+- counts: {counts}
+
+Goals:
+- Produce a crisp digest readable in under 2 minutes
+- Prioritize executive relevance
+- Avoid jargon and sensational tone
+
+Formatting Rules:
+- Start with Top of Mind summary
+- Group stories by category
+- Each story should have:
+  headline
+  2–3 sentence synopsis
+  publication name
+  link
+
+Output Two Blocks:
+A) STRICT JSON:
+{{
+  "digest_date": "{digest_date}",
+  "time_window_hours": {time_window_hours},
+  "included_items": [...]
+}}
+
+B) EMAIL BODY (Gmail-ready plain text)
